@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
     <title>My AI Daily &amp; Weekly Briefings</title>
-    <link>https://YOUR-USERNAME.github.io/news-podcast</link>
+    <link>https://duncanmaeday.github.io/daily-briefings-db26</link>
     <description>Automated audio summaries from Claude, Muse, and Gemini.</description>
     <language>en-au</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:25:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:36:04 +0000</lastBuildDate>
     <itunes:author>Daniel</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
       <title>2026-12-13 — Claude Daily</title>
       <description>2026-12-13 — Claude Daily</description>
-      <enclosure url="https://YOUR-USERNAME.github.io/news-podcast/2026-12-13-claude-daily.mp3" length="96192" type="audio/mpeg"/>
+      <enclosure url="https://duncanmaeday.github.io/daily-briefings-db26/2026-12-13-claude-daily.mp3" length="96192" type="audio/mpeg"/>
       <guid isPermaLink="false">2026-12-13-claude-daily</guid>
       <pubDate>Sat, 12 Dec 2026 23:25:36 +0000</pubDate>
     </item>
